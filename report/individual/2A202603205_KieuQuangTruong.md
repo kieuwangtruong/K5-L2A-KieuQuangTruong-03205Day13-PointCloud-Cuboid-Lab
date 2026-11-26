@@ -5,7 +5,7 @@
 ## 1. Kết luận trước
 Task `D13-2A202603205`, Job `#27`. Môi trường Windows, CVAT `2.82.1`. Danh sách frame được ghi theo thứ tự trong mục 2.
 
-- **Điều kiện làm bài** — TODO(học viên): tên trình duyệt đã dùng và MSSV bạn ngồi cạnh.
+- **Điều kiện làm bài** — Trình duyệt Google Chrome. TODO(học viên): MSSV bạn ngồi cạnh.
 - **Kết quả** — TODO(học viên): tổng số cuboid, frame ít cuboid nhất và lý do quan sát được, số cuboid có cờ tự kiểm. Đối chiếu với Bảng A và phiếu tự kiểm sau lần `sync` cuối.
 - **Tự đánh giá** — TODO(học viên): phần tin nhất và phần còn yếu nhất, kèm lý do ngắn.
 
@@ -23,8 +23,8 @@ Trong hệ VF, phía trước xe là −y, +x sang trái xe và +y ra sau xe. Đ
 
 | Frame | Cạnh trước (−y), hướng +x và +y trên ảnh Top | Mặt đường (phẳng/dốc, độ thấp so với LiDAR) | Vật xa nhất đọc được và khoảng cách | Hướng camera không thấy | Loại vật thấy | Vật phía sau / hai bên | Cụm chưa đọc được |
 |---|---|---|---|---|---|---|---|
-| `s01f10` | TODO(học viên) | | | | | | |
-| `s01f38` | TODO(học viên) | | | | | | |
+| `s01f10` | Phía trước ở cạnh trên (−y), +x sang trái ảnh, +y xuống dưới | TODO(học viên) | | | | | |
+| `s01f38` | Phía trước ở cạnh trên (−y), +x sang trái ảnh, +y xuống dưới | TODO(học viên) | | | | | |
 
 - **Chỉ camera** — TODO(học viên): ba chi tiết thực tế, ghi frame và camera cho từng chi tiết.
 - **Chỉ LiDAR** — TODO(học viên): ba chi tiết thực tế, ghi frame và vị trí của vật hoặc cụm điểm.
@@ -47,9 +47,9 @@ Tám frame lướt:
 
 | Vật | Frame, idx | Class | Mũi tên yaw đúng hướng? | Đáy chạm đường? | Đã kiểm Top/Side/Front + ảnh? | Kích thước trong bảng 4.3? |
 |---|---|---|---|---|---|---|
-| (a) xe con gần | TODO(học viên) | | | | | |
-| (b) xe buýt hoặc xe tải | TODO(học viên) | | | | | |
-| (c) người đi bộ hoặc xe hai bánh | TODO(học viên) | | | | | |
+| (a) xe con gần | `s01f10`, `5` | Car | TODO(học viên) | | | |
+| (b) xe buýt hoặc xe tải | `s01f10`, `1` | Truck | TODO(học viên) | | | |
+| (c) người đi bộ hoặc xe hai bánh | `s01f38`, `7` | Cyclist | TODO(học viên) | | | |
 
 - **Vòng hiệu chuẩn** — TODO(học viên): điểm lệch quan sát được (tâm, kích thước hoặc yaw) và cách hiểu guideline mà lớp đã chốt.
 - **Vật bỏ qua** — TODO(học viên): frame, vị trí, mô tả và loại nghi vấn như `UNCERTAIN_CLASS` hoặc `LOW_VISIBILITY`. Ghi “không có” nếu thực tế không bỏ qua vật nào.
@@ -91,12 +91,12 @@ Mật độ theo khoảng cách (4 cuboid ở các `dist_m` khác nhau):
 | TODO(học viên) | | |
 
 - **Xu hướng mật độ** — TODO(học viên): so sánh hai cuboid, ghi tỉ số khoảng cách và số điểm. Đối chiếu với trung vị của xe con trong slide bài giảng (1.968 điểm ở 0–10 m, 718 ở 10–20 m, 214 ở 20–30 m, 72 ở 30–40 m và 19 ở 60–80 m).
-- **Cuboid đã sửa** — TODO(học viên): ghi hai cặp `frame`, `idx` và từng thay đổi đã thực hiện sau `preview` hoặc `selfcheck`. Dùng `idx` trong lần xuất cuối.
+- **Cuboid đã sửa** — Đã chỉnh yaw của cuboid `s01f10`, `idx 5`. TODO(học viên): ghi `frame`, `idx` và thay đổi của cuboid thứ hai.
 - **Cảnh báo giữ nguyên** — TODO(học viên): với mỗi trường hợp, ghi `frame`, `idx`, cảnh báo và căn cứ từ point cloud hoặc ảnh camera.
 
 **Kiểm dài/rộng.** Với trường hợp còn cờ `length < width` trong bản xuất cuối, đối chiếu vạch đỏ ngắn ở **Top** với trục dọc thân và đầu xe trên ảnh camera. Ghi kết quả kiểm vào phần tự kiểm trên.
 
-**Kiểm chéo** — TODO(học viên): MSSV người kiểm, hai số đã đối chiếu với Bảng A, kết quả khớp hay lệch và thay đổi đã thực hiện nếu có.
+**Kiểm chéo** — MSSV người kiểm `2A202603132`. TODO(học viên): ghi hai số đã đối chiếu với Bảng A, kết quả khớp hay lệch và thay đổi đã thực hiện nếu có.
 
 ## 6. Ý nghĩa của nhãn, cách dùng AI và điều còn chưa chắc
 
